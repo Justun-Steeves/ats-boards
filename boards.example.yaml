@@ -1,0 +1,12 @@
+# Boards to poll with `python -m atsboards fetch-all boards.example.yaml`.
+# Find a company's provider and slug with `python -m atsboards discover "Name"`.
+boards:
+  - company: Stripe
+    provider: greenhouse
+    slug: stripe
+  - company: Notion
+    provider: ashby
+    slug: notion
+  - company: Palantir
+    provider: lever
+    slug: palantir
